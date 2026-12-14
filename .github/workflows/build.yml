@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Unzip project
+        run: unzip -o SmartShutter.zip && cp -r SmartShutter/. . && rm -rf SmartShutter
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
